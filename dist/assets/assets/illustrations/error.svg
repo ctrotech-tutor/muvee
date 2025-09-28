@@ -1,8 +1,0 @@
-<svg width="200" height="200" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <title>Invalid Link Error</title>
-    <path d="M14.1214 9.87871C15.2929 8.70714 17.1612 8.70714 18.3327 9.87871L19.747 11.2929C20.9185 12.4645 20.9185 14.3327 19.747 15.5043L18.3327 16.9185C17.1612 18.0901 15.2929 18.0901 14.1214 16.9185L12.7071 15.5043" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M9.87868 14.1213C8.70711 15.2929 6.83882 15.2929 5.66725 14.1213L4.25299 12.7071C3.08142 11.5355 3.08142 9.66725 4.25299 8.49568L5.66725 7.08142C6.83882 5.90985 8.70711 5.90985 9.87868 7.08142L11.2929 8.49568" stroke="#495057" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="12" y1="12" x2="12" y2="12" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round"/>
-    <line x1="8" y1="16" x2="6" y2="18" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
-    <line x1="18" y1="6" x2="16" y2="8" stroke="#495057" stroke-width="2" stroke-linecap="round"/>
-</svg>
