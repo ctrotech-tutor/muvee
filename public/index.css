@@ -1,0 +1,160 @@
+/**
+ * =============================================================================
+ * Main Stylesheet for Muvee Application
+ *
+ * This file is organized into four main sections:
+ * 1. Base Styles: Global styles applied to root elements and browser overrides.
+ * 2. Utilities: Reusable helper classes (e.g., for hiding scrollbars).
+ * 3. Component Styles: Styles for specific UI components (e.g., carousel, buttons).
+ * 4. Animations: Reusable keyframe animations and transition classes.
+ * =============================================================================
+ */
+
+/* =============================================================================
+ * 1. Base Styles
+ * ============================================================================= */
+
+/**
+ * Hide the default scrollbar across all browsers for the main document,
+ * while still allowing scrolling.
+ */
+:root {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+:root::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/**
+ * Overrides the default browser-injected background color on autofilled
+ * input fields in WebKit browsers (Chrome, Safari, Edge) to match
+ * the application's custom color scheme.
+ */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  /* Set the text fill color to your app's primary text color. */
+  -webkit-text-fill-color: #9CA4AB !important; /* 'text' color */
+
+  /* Use a large inset box-shadow with your input's background color to "paint over" the browser's default. */
+  box-shadow: 0 0 0px 1000px #0F0D23 inset !important; /* 'searchBar' color */
+  
+  /* This transition trick helps prevent a brief flash of the default color on some systems. */
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* =============================================================================
+ * 2. Utilities
+ * ============================================================================= */
+
+/**
+ * A reusable utility class to hide the scrollbar on any element.
+ */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* =============================================================================
+ * 3. Component Styles
+ * ============================================================================= */
+
+/* --- Sort Button --- */
+.sort-button.active-sort {
+  background-color: #AB8BFF; /* 'darkAccent' color */
+  color: #FFFFFF;
+}
+
+/* --- Hero Carousel --- */
+
+#hero-carousel {
+  perspective: 1000px; /* Creates the 3D space for child elements. */
+  overflow: visible;   /* Allows slides to be seen outside the container for the 3D effect. */
+}
+
+.hero-slide-container {
+  position: relative;
+  transform-style: preserve-3d; /* Enables 3D transformations for the slides. */
+}
+
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* Prevents flickering during 3D transforms. */
+  /* Animate any changes to transform and opacity smoothly. */
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease;
+}
+
+/* Visual states for carousel slides */
+.hero-slide.is-active {
+  transform: translateX(0) translateZ(0) rotateY(0);
+  opacity: 1;
+  z-index: 20;
+}
+
+.hero-slide.is-previous {
+  transform: translateX(-55%) translateZ(-250px) rotateY(45deg);
+  opacity: 0.3;
+  z-index: 10;
+}
+
+.hero-slide.is-next {
+  transform: translateX(55%) translateZ(-250px) rotateY(-45deg);
+  opacity: 0.3;
+  z-index: 10;
+}
+
+/* Hides slides that are not in the immediate view */
+.hero-slide:not(.is-active):not(.is-previous):not(.is-next) {
+  transform: translateX(0) translateZ(-500px) rotateY(0);
+  opacity: 0;
+  z-index: 0;
+}
+
+/* --- Hero Carousel Dots --- */
+.hero-dot.active {
+  background-color: #FFFFFF;
+  width: 1.5rem; /* 24px */
+}
+
+/* =============================================================================
+ * 4. Animations & Transitions
+ * ============================================================================= */
+
+/**
+ * 1. Page-level fade-in for router transitions.
+ *    Applied to the direct child of the app-root container.
+ */
+.shell > * {
+  animation: page-fade-in 0.5s ease-in-out;
+}
+
+@keyframes page-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/**
+ * 2. Class-based fade-in for individual elements (e.g., on scroll).
+ *    Used by an Intersection Observer to trigger visibility.
+ */
+.fade-in-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.fade-in-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

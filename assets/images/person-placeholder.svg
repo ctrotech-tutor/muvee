@@ -1,0 +1,12 @@
+<svg width="185" height="278" viewBox="0 0 185 278" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background using your 'ratingBox' color -->
+  <rect width="185" height="278" fill="#221F3D"/>
+  
+  <!-- Person Icon using your 'accentText' color -->
+  <g opacity="0.5">
+    <!-- Head -->
+    <circle cx="92.5" cy="104" r="30" stroke="#A8B5DB" stroke-width="4"/>
+    <!-- Body -->
+    <path d="M137.5 203C137.5 178.433 117.167 158 92.5 158C67.833 158 47.5 178.433 47.5 203" stroke="#A8B5DB" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    
+    <title>Muvee</title>
+
+    <!-- PWA Manifest and Theme Color -->
+    <link rel="manifest" href="/public/manifest.json" />
+    <meta name="theme-color" content="#030014" /> <!-- Using your 'primary' color -->
+    
+    <meta name="color-scheme" content="light dark" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    
+    <!-- Favicon (using your logo.svg) -->
+    <link rel="icon" href="/public/logo.svg" type="image/svg+xml" />
+    
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="MUVEE" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    
+    <!-- Tailwind CSS with your custom configuration -->
+    <script src="/public/tailwind.js"></script>
+    <link rel="stylesheet" href="/public/index.css"/>
+  
+    <script src="/tailwindConfig.js"></script>
+</head>
+<body class="bg-primary text-text antialiased">
+    <!-- 
+      The single root element for our entire application.
+      All content (layouts, screens, components) will be rendered here by JavaScript.
+    -->
+    <div id="app-root"></div>
+
+    <!-- 
+      THIRD-PARTY LIBRARIES
+      These are the external tools we are using.
+    -->
+
+    <!-- 1. Navigo.js (for client-side routing) -->
+    <script src="/public/navigo.js"></script>
+    
+    <!-- 2. Dexie.js (for easier IndexedDB access) -->
+    <script src="/public/dexie.js"></script>
+    
+    <script src="/public/hammer.min.js"></script>
+    
+    <!-- 3. Ionicons (for icons) -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- 
+      YOUR APPLICATION'S JAVASCRIPT
+      Load your scripts as ES6 modules. The `main.js` file will be the entry point
+      that imports everything else (layouts, screens, etc.).
+    -->
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>

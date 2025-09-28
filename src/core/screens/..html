@@ -1,0 +1,30 @@
+async function render() {
+  return `
+		<div class="flex-1 px-5 scrollbar-hide pb-10 min-h-[100%]">
+				<!-- Top Background Image -->
+				<header class="absolute top-0 left-0 w-full h-1/2 z-0">
+						<img src="assets/images/bg.png" alt="Abstract background" class="w-full h-full object-cover opacity-30" />
+				</header>
+				
+				<img class="mx-auto mb-5 mt-20 w-[4rem]" src="assets/images/logo.svg" />
+				
+				<div class="mt-5 flex-1">
+						<div class="flex-row items-center bg-dark-200 rounded-full">
+								<ion-icon name="assets/icons/search.svg" class="size-5 object-contain text-darkAccent">
+										<input 
+												class="mt-2 flex-1 text-darkAccent font-medium"
+												placeholder="search"
+												onclick="navigate('/search')"
+												readonly
+												/>
+						</div>
+				</div>
+				
+		</div>
+  `;
+}// The configuration object that this screen exports
+export const HomeScreen = {
+  render: render, // The function to call to get the content
+  after_render: async () => {},
+  layout: 'AppShellLayout' // The name of the layout to use
+};

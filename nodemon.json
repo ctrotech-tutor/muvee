@@ -1,0 +1,7 @@
+{
+  "watch": ["src/", "public/", "server/"],
+  "ext": "js,json,html,css",
+  "ignore": ["node_modules/", "server/api/", "assets/"],
+  "exec": "node server/dev-server.js"
+}
+
