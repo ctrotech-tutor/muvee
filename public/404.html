@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found - Muvee</title>
+
+    <!-- PWA Manifest and Theme Color -->
+    <link rel="manifest" href="/public/manifest.json" />
+    <meta name="theme-color" content="#030014" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/public/logo.svg" type="image/svg+xml" />
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS and Custom Config -->
+    <script src="./tailwind.js" defer></script>
+    <script src="/tailwindConfig.js"></script>
+
+    <!-- Default Styles -->
+    <style>
+        body {
+            background-color: #030014; /* 'primary' color */
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-primary text-text antialiased">
+
+    <div class="flex min-h-screen flex-col items-center justify-center p-6 text-center">
+        
+        <!-- Illustration -->
+        <div class="w-full max-w-sm mb-8">
+            <img src="../assets/illustrations/error-404.svg" alt="Page Not Found Illustration" class="w-full h-auto">
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-3xl md:text-4xl font-extrabold text-white">
+            Page Not Found
+        </h1>
+
+        <!-- Helper Text -->
+        <p class="max-w-md text-lg text-accentText mt-4">
+            Oops! It looks like the page you're looking for doesn't exist. Maybe it was moved, or you typed the address incorrectly.
+        </p>
+
+        <!-- Call to Action Button -->
+        <div class="mt-12">
+            <a href="/" class="bg-darkAccent text-white font-bold py-3 px-8 rounded-lg text-lg shadow-lg transform transition-transform hover:scale-105 inline-block">
+                Go to Home
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
