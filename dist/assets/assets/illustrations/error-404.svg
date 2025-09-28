@@ -1,0 +1,70 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+    <!-- 
+      SVG Illustration: "error-404.svg"
+      Concept: "Lost in the Cosmos" - A character searching for something that isn't there.
+      Palette: primary, secondary, darkAccent, accentText, secondaryText.
+    -->
+    <style>
+        .bg-primary { fill: #030014; }
+        .accent-main { fill: #AB8BFF; } /* darkAccent */
+        .accent-light { fill: #D6C7FF; } /* secondaryText */
+        .text-color { fill: #A8B5DB; } /* accentText */
+        .dark-panel { fill: #221F3D; } /* ratingBox */
+        .outline-stroke { stroke: #A8B5DB; stroke-width: 2; fill: none; }
+        .star { fill: #A8B5DB; }
+    </style>
+
+    <g id="Scene">
+        <!-- Background -->
+        <rect class="bg-primary" width="500" height="500" />
+
+        <!-- Starfield -->
+        <g id="Stars">
+            <circle class="star" cx="50" cy="80" r="3" />
+            <circle class="star" cx="450" cy="120" r="2" />
+            <circle class="star" cx="120" cy="450" r="2" />
+            <circle class="star" cx="400" cy="400" r="3" />
+            <circle class="star" cx="250" cy="50" r="2" />
+            <path class="star" d="M100 200 L102 195 L104 200 L109 202 L104 204 L102 209 L100 204 L95 202 Z" />
+            <path class="star" d="M380 300 L382 295 L384 300 L389 302 L384 304 L382 309 L380 304 L375 302 Z" opacity="0.7"/>
+        </g>
+
+        <!-- Floating Movie-related Debris -->
+        <g id="Debris">
+            <!-- Film Strip -->
+            <path class="outline-stroke" d="M50 300 Q 80 280, 110 310 T 150 300" />
+            <rect class="text-color" x="60" y="295" width="5" height="5" />
+            <rect class="text-color" x="85" y="290" width="5" height="5" />
+            <rect class="text-color" x="115" y="300" width="5" height="5" />
+            <rect class="text-color" x="140" y="295" width="5" height="5" />
+
+            <!-- Popcorn -->
+            <g transform="translate(400, 200)">
+                <path class="accent-light" d="M0,0 Q5,-10 10,0 Q15,-10 20,0 Q15,5 10,10 Q5,5 0,0 Z" />
+            </g>
+        </g>
+
+        <!-- Character and Telescope -->
+        <g id="Character" transform="translate(150, 180)">
+            <!-- Telescope -->
+            <g id="Telescope">
+                <path class="dark-panel" d="M 0 0 L 100 40 L 95 55 L -5 15 Z" />
+                <path class="accent-main" d="M 100 40 L 110 35 L 105 60 L 95 55 Z" />
+                <circle class="bg-primary" cx="105" cy="47.5" r="8" />
+                <circle class="outline-stroke" cx="105" cy="47.5" r="9" />
+            </g>
+            
+            <!-- Character Body -->
+            <circle class="accent-main" cx="-10" cy="50" r="30" />
+            
+            <!-- Character Eye -->
+            <circle class="bg-primary" cx="-5" cy="15" r="15" />
+            <circle class="accent-light" cx="-5" cy="15" r="5" />
+        </g>
+
+        <!-- The "404" Text as part of the illustration -->
+        <g id="404Text" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="120" class="text-color" opacity="0.1">
+            <text x="250" y="300">404</text>
+        </g>
+    </g>
+</svg>

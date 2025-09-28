@@ -1,0 +1,16 @@
+<svg width="500" height="750" viewBox="0 0 500 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Background using your app's 'ratingBox' color.
+    The dimensions (500x750) create the standard 2:3 movie poster aspect ratio.
+  -->
+  <rect width="500" height="750" fill="#221F3D"/>
+  
+  <!-- 
+    A clean, universally understood "film" icon.
+    - It uses your 'accentText' color for brand consistency.
+    - Opacity is set to 0.5 to make it look like a subtle placeholder.
+  -->
+  <g opacity="0.5" fill="#A8B5DB">
+    <path d="M150 150H350C366.569 150 380 163.431 380 180V570C380 586.569 366.569 600 350 600H150C133.431 600 120 586.569 120 570V180C120 163.431 133.431 150 150 150ZM150 180V240H350V180H150ZM150 510V570H350V510H150ZM120 270V480H180V270H120ZM320 270V480H380V270H320Z"/>
+  </g>
+</svg>
